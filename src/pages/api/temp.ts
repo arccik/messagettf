@@ -1,3 +1,11 @@
+import type { NextApiRequest, NextApiResponse } from "next";
+
+// The original scratch script below is commented out. Next 15 requires every
+// API route to export a handler, so this route just returns 404.
+export default function handler(_req: NextApiRequest, res: NextApiResponse) {
+  res.status(404).end();
+}
+
 // import type { NextApiRequest, NextApiResponse } from "next";
 // import { prisma } from "~/server/db";
 

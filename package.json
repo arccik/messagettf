@@ -23,7 +23,7 @@
     "@trpc/react-query": "^10.26.0",
     "@trpc/server": "^10.26.0",
     "@types/react-modal": "^3.16.0",
-    "bcrypt": "^5.1.0",
+    "bcrypt": "^6.0.0",
     "clsx": "^2.0.0",
     "framer-motion": "^10.12.16",
     "micro": "^10.0.1",
